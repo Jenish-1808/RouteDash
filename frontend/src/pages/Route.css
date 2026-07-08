@@ -1,0 +1,235 @@
+.page-container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+  }
+  
+  .dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .dashboard-actions {
+    margin: 20px 0;
+    display: flex;
+    gap: 10px;
+  }
+  
+  .profile-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+  }
+  
+  .route-form,
+  .stop-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 500px;
+  }
+  
+  .route-form input,
+  .route-form select,
+  .stop-form input {
+    padding: 10px;
+  }
+  
+  .route-form button,
+  .stop-form button,
+  .logout-btn {
+    padding: 10px 15px;
+    cursor: pointer;
+  }
+  
+  /* Table styles handled globally by index.css */
+  
+  .stop-card {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-top: 10px;
+  }
+
+  .page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+  }
+  
+  .header-actions {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .header-actions button {
+    padding: 10px 15px;
+    cursor: pointer;
+  }
+
+
+  /* Layout, sidebar and content styles handled globally by index.css */
+
+
+  .route-actions {
+    margin: 25px;
+    display: flex;
+    gap: 12px;
+  }
+  
+  .route-status {
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-transform: capitalize;
+  }
+  
+  .route-status-planned {
+    background: #fef3c7;
+    color: #92400e;
+  }
+  
+  .route-status-in_progress {
+    background: #dbeafe;
+    color: #1d4ed8;
+  }
+  
+  .route-status-completed {
+    background: #dcfce7;
+    color: #166534;
+  }
+  
+  .route-status-cancelled {
+    background: #fee2e2;
+    color: #b91c1c;
+  }
+  
+  .status-message {
+    font-weight: 600;
+    padding: 10px 15px;
+    border-radius: 8px;
+  }
+  
+  .status-message.success {
+    background: #dcfce7;
+    color: #166534;
+  }
+  
+  .status-message.danger {
+    background: #fee2e2;
+    color: #b91c1c;
+  }
+
+  .route-filter-container{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    gap:20px;
+    margin-bottom:24px;
+    flex-wrap:wrap;
+}
+
+.route-filter-left{
+    display:flex;
+    gap:18px;
+    flex-wrap:wrap;
+}
+
+.route-filter-item{
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+}
+
+.route-filter-item label{
+    font-size:14px;
+    font-weight:600;
+    color:#334155;
+}
+
+.route-filter-item select{
+    min-width:190px;
+    height:42px;
+    border:1px solid #d1d5db;
+    border-radius:10px;
+    padding:0 14px;
+    background:#ffffff;
+    font-size:15px;
+    cursor:pointer;
+    transition:.2s;
+}
+
+.route-filter-item select:hover{
+    border-color:#2563eb;
+}
+
+.route-filter-item select:focus{
+    outline:none;
+    border-color:#2563eb;
+    box-shadow:0 0 0 3px rgba(37,99,235,.15);
+}
+
+.route-filter-right{
+    font-weight:600;
+    color:#475569;
+    font-size:15px;
+}
+
+.pagination-container{
+  margin-top:24px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:10px;
+  flex-wrap:wrap;
+}
+
+.pagination-pages{
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+}
+
+.pagination-btn{
+  min-width:42px;
+  height:42px;
+  padding:0 16px;
+  border:none;
+  border-radius:10px;
+  background:#e2e8f0;
+  color:#1e293b;
+  font-weight:600;
+  cursor:pointer;
+  transition:.2s;
+}
+
+.pagination-btn:hover:not(:disabled){
+  background:#2563eb;
+  color:white;
+
+}
+
+.pagination-btn.active{
+  background:#2563eb;
+  color:white;
+
+}
+
+.pagination-btn:disabled{
+  opacity:.5;
+  cursor:not-allowed;
+
+}
+
+.pagination-ellipsis{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-width:40px;
+  font-size:18px;
+  font-weight:700;
+  color:#64748b;
+
+}

@@ -1,0 +1,351 @@
+.page-title {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #0f172a;
+  }
+  
+  .page-subtitle {
+    margin: 4px 0 0;
+    font-size: 13px;
+    color: #64748b;
+  }
+  
+  .loading {
+    padding: 3rem;
+    text-align: center;
+    color: #64748b;
+  }
+  
+  .loading--error {
+    color: #dc2626;
+  }
+  
+  .retry-route-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    font-size: 15px;
+    font-weight: 600;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.35);
+    cursor: pointer;
+    white-space: nowrap;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  
+  .retry-route-btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(99, 102, 241, 0.5);
+  }
+  
+  .retry-route-btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.75;
+  }
+  
+  /* Stat cards */
+  
+  .stats-row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(160px, 1fr));
+    gap: 14px;
+    margin-bottom: 20px;
+  }
+  
+  @media (max-width: 640px) {
+    .stats-row {
+      grid-template-columns: 1fr;
+    }
+  }
+  
+  .stat-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px 20px;
+    border-radius: 14px;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  }
+  
+  .stat-icon {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+  }
+  
+  .stat-card--pending .stat-icon {
+    background: #fef3c7;
+  }
+  
+  .stat-card--retried .stat-icon {
+    background: #dbeafe;
+  }
+  
+  .stat-card--total .stat-icon {
+    background: #e2e8f0;
+  }
+  
+  .stat-value {
+    font-size: 24px;
+    font-weight: 800;
+    color: #0f172a;
+    line-height: 1.1;
+  }
+  
+  .stat-label {
+    font-size: 12.5px;
+    color: #64748b;
+    font-weight: 600;
+    margin-top: 2px;
+  }
+  
+  /* Table */
+  
+  .table-card {
+    padding: 0;
+    overflow: hidden;
+  }
+  
+  .table-responsive {
+    overflow-x: auto;
+  }
+  
+  .failed-deliveries-table {
+    width: 100%;
+    min-width: 1080px;
+    border-collapse: collapse;
+  }
+  
+  .col-checkbox {
+    width: 44px;
+  }
+  
+  .col-address {
+    width: 190px;
+  }
+  
+  .col-contact {
+    width: 130px;
+  }
+  
+  .col-driver {
+    width: 130px;
+  }
+  
+  .col-priority {
+    width: 90px;
+  }
+  
+  .col-failed-at {
+    width: 150px;
+  }
+  
+  .col-reason {
+    width: 170px;
+  }
+  
+  .col-retries {
+    width: 80px;
+  }
+  
+  .col-status {
+    width: 110px;
+  }
+  
+  .col-actions {
+    width: 120px;
+  }
+  
+  .failed-deliveries-table thead th {
+    position: sticky;
+    top: 0;
+    background: #f8fafc;
+    color: #64748b;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    padding: 14px;
+    border-bottom: 2px solid #e2e8f0;
+    white-space: nowrap;
+  }
+  
+  .failed-deliveries-table tbody td {
+    padding: 12px 14px;
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 13.5px;
+    color: #334155;
+    vertical-align: middle;
+  }
+  
+  .failed-deliveries-table tbody tr:nth-child(even) {
+    background-color: #fafbfc;
+  }
+  
+  .failed-deliveries-table tbody tr {
+    transition: background-color 0.15s;
+  }
+  
+  .failed-deliveries-table tbody tr:hover {
+    background-color: #f1f5f9;
+  }
+  
+  .failed-deliveries-table tbody tr.row-retried {
+    color: #94a3b8;
+  }
+  
+  .failed-deliveries-table tbody tr.row-retried td {
+    color: #94a3b8;
+  }
+  
+  .failed-deliveries-table tbody tr.row-selected {
+    background-color: #eef2ff;
+  }
+  
+  .failed-deliveries-table tbody tr.row-selected:hover {
+    background-color: #e0e7ff;
+  }
+  
+  .text-center {
+    text-align: center;
+  }
+  
+  .cell-truncate {
+    max-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  
+  .col-timestamp {
+    font-size: 12.5px;
+    color: #64748b;
+    white-space: nowrap;
+  }
+  
+  .col-retries-value {
+    font-weight: 700;
+    color: #475569;
+  }
+  
+  .priority-badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    border: 1px solid transparent;
+    white-space: nowrap;
+  }
+  
+  .priority-badge--high {
+    background-color: #fef2f2;
+    color: #dc2626;
+    border-color: #fca5a5;
+  }
+  
+  .priority-badge--medium {
+    background-color: #fffbeb;
+    color: #d97706;
+    border-color: #fcd34d;
+  }
+  
+  .priority-badge--low {
+    background-color: #f0fdf4;
+    color: #16a34a;
+    border-color: #86efac;
+  }
+  
+  .reason-badge {
+    display: inline-block;
+    max-width: 100%;
+    background-color: #fef2f2;
+    color: #b91c1c;
+    padding: 3px 8px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    vertical-align: bottom;
+  }
+  
+  .status-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 6px;
+    border: 1px solid transparent;
+    white-space: nowrap;
+  }
+  
+  .status-badge--retried {
+    background-color: #eff6ff;
+    color: #2563eb;
+    border-color: #bfdbfe;
+  }
+  
+  .status-badge--pending {
+    background-color: #fef3c7;
+    color: #b45309;
+    border-color: #fcd34d;
+  }
+  
+  .close-btn {
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    background-color: #1e293b;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background-color 0.2s;
+  }
+  
+  .close-btn:hover:not(:disabled) {
+    background-color: #0f172a;
+  }
+  
+  .close-btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+  }
+  
+  .empty-state-cell {
+    padding: 3rem;
+    text-align: center;
+    color: #94a3b8;
+  }
+  
+  .empty-state-icon {
+    font-size: 48px;
+    margin-bottom: 12px;
+  }
+  
+  .empty-state-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #475569;
+  }
+  
+  .empty-state-subtitle {
+    font-size: 13px;
+    margin-top: 4px;
+  }
